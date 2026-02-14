@@ -15,36 +15,40 @@ v-shield/
 
 - WordPress 6.5
 - Elementor Page Builder
-- Theme: [nombre del theme]
+- Theme: Astra
 - Custom CSS & JS
-- WPForms
 
 ## 📂 Archivos Personalizados
 
 ### CSS (`/css`)
-- `custom-styles.css` - Estilos del personalizador de WordPress
-- `hero-styles.css` - Estilos del hero section
-- `buttons.css` - Estilos de botones y CTAs
-- [lista todos los archivos CSS que tienes]
+- `EFECTOS TERMINAL PEQUEÑA.css` - Estilos del terminal
+- `FIXED REVEAL.css` -Arreglos
+- `GLOBAL.css` - Estilos generales
 
 ### JavaScript (`/js`)
-- `animations.js` - Animaciones y efectos visuales
-- `scroll-effects.js` - Efectos de scroll
-- [lista todos los archivos JS que tienes]
+- `FIXED.js` - Animaciones y efectos visuales
+- `REVEAL MINIMO.js` - Efectos de scroll
+- `REVEAL.js`- Efectos reveal
+- `TERMINAL GRANDE.js`- Terminal grande
+- `TERMINAL PEQUEÑA.js` - Terminal pequeña
 
 ## 📸 Capturas
 
 ### Homepage
-![Homepage](screenshots/homepage.png)
+![Homepage](https://raw.githubusercontent.com/moisesvalero/v-shield/main/SCREENSHOTS/HOMEPAGE.jpeg)
 
-### Servicios
-![Servicios](screenshots/servicios.png)
+
+### Terminal
+![Terminal](https://raw.githubusercontent.com/moisesvalero/v-shield/main/SCREENSHOTS/TERMINAL.jpeg)
+
 
 ### Contacto
-![Contacto](screenshots/contacto.png)
+![Contacto](https://raw.githubusercontent.com/moisesvalero/v-shield/main/SCREENSHOTS/CONTACTO.jpeg)
+
 
 ### Responsive
-![Móvil](screenshots/movil.png)
+![Móvil](https://raw.githubusercontent.com/moisesvalero/v-shield/main/SCREENSHOTS/MOVIL.jpeg)
+
 
 ## ⚡ Características Técnicas
 
@@ -91,5 +95,17 @@ Si quieres ver el código en acción:
 Febrero 2026
 
 ---
+## 📄 Licencia
+
+Este proyecto está protegido bajo la licencia **CC BY-NC-ND 4.0**.
+
+Esto significa que:
+
+- No se permite el uso comercial.
+- No se permite modificar el código.
+- No se permite redistribuir versiones derivadas.
+- Solo se permite compartir el proyecto tal cual, con atribución al autor.
+
+🔗 Licencia completa: https://creativecommons.org/licenses/by-nc-nd/4.0/
 
 **Nota:** Este proyecto demuestra habilidades en desarrollo frontend (CSS/JS) aplicado a WordPress, creación de landing pages de conversión, y optimización de rendimiento.

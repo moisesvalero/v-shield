@@ -1,0 +1,45 @@
+/* ————————————————
+   EFECTO 4: Respiración suave
+   ———————————————— */
+#vs-terminal-body {
+    position: relative;
+    animation: breathe 12s ease-in-out infinite;
+}
+
+@keyframes breathe {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.98; }
+}
+
+/* ————————————————
+   EFECTO 6: Ruido digital sutil
+   ———————————————— */
+#vs-terminal-body::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMB/axuE9sAAAAASUVORK5CYII=') repeat;
+    opacity: 0.015;
+    animation: noise 0.2s steps(2) infinite;
+    pointer-events: none;
+}
+
+@keyframes noise {
+    0% { transform: translate(0,0); }
+    50% { transform: translate(-1px,1px); }
+    100% { transform: translate(0,0); }
+}
+/* ————————————————
+   EFECTO A: Micro‑glitch sutil
+   ———————————————— */
+.vs-terminal-line.glitch {
+    animation: glitch 0.08s linear;
+}
+
+@keyframes glitch {
+    0% { transform: translateX(0); }
+    50% { transform: translateX(1px); }
+    100% { transform: translateX(0); }
+}
+
+

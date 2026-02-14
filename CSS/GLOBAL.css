@@ -1,0 +1,1443 @@
+/* ========================================================= */
+/* 1) TIPOGRAFÍA PREMIUM (Stripe-like)                       */
+/* ========================================================= */
+
+body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #111;
+    line-height: 1.6;
+}
+
+/* Títulos grandes y limpios */
+h1, .vs-hero-title-stripe {
+    font-size: 56px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+h2 {
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: -0.3px;
+}
+
+h3 {
+    font-size: 28px;
+    font-weight: 600;
+}
+
+
+/* Subtítulos suaves */
+.vs-hero-sub-stripe {
+    font-size: 22px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* ========================================================= */
+/* 2) ESPACIADO GLOBAL (Stripe usa mucho aire)               */
+/* ========================================================= */
+
+body:not(.elementor-editor-active) section {
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+
+.vs-hero-left {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+/* ========================================================= */
+/* 3) ANIMACIÓN REVEAL SUAVE (Stripe-like)                   */
+/* ========================================================= */
+
+body:not(.elementor-editor-active) .reveal {
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+
+body:not(.elementor-editor-active) .reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* Cascada suave del hero */
+.hero-title.reveal { transition-delay: 0s; }
+.hero-subtitle.reveal { transition-delay: 0.08s; }
+.hero-cta.reveal { transition-delay: 0.16s; }
+.console-wrapper.reveal { transition-delay: 0.24s; }
+
+/* ========================================================= */
+/* 4) SOMBRAS PREMIUM (profundidad suave estilo Stripe)      */
+/* ========================================================= */
+
+.vs-bento-card,
+.vs-step,
+.vs-price-card,
+.vs-feature-card,
+.vs-testimonial-card,
+.console-wrapper {
+    box-shadow: 0 20px 40px rgba(0,0,0,0.06);
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    transition: 0.25s ease;
+}
+
+/* Hover elegante */
+.vs-bento-card:hover,
+.vs-step:hover,
+.vs-price-card:hover,
+.vs-feature-card:hover,
+.vs-testimonial-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 28px 60px rgba(0,0,0,0.08);
+}
+
+/* ========================================================= */
+/* 5) BOTONES PREMIUM (gradiente sutil estilo Stripe)        */
+/* ========================================================= */
+
+.vs-btn,
+.vs-price-btn,
+.vs-header-cta {
+    background: linear-gradient(135deg, #111, #333);
+    color: #fff;
+    padding: 14px 26px;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: 0.25s ease;
+}
+
+.vs-btn:hover,
+.vs-price-btn:hover,
+.vs-header-cta:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(135deg, #000, #222);
+}
+
+/* ========================================================= */
+/* 6) ICONOS CON MICROINTERACCIÓN                            */
+/* ========================================================= */
+
+.vs-bento-icon,
+.vs-feature-icon {
+    transition: 0.2s ease;
+}
+
+.vs-bento-icon:hover,
+.vs-feature-icon:hover {
+    transform: scale(1.05);
+}
+
+/* ========================================================= */
+/* 7) SECCIONES ALTERNAS (ritmo visual estilo Stripe)        */
+/* ========================================================= */
+
+.vs-section:nth-child(even) {
+    background: #fafafa;
+}
+
+
+/* ========================================================= */
+/* 8) HEADER PREMIUM (sticky + sombra suave)                 */
+/* ========================================================= */
+
+.vs-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: #ffffff;
+    border-bottom: 1px solid #eee;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.04);
+}
+
+/* ========================================================= */
+/* 9) TERMINAL PEQUEÑA DEL HERO (más premium)                */
+/* ========================================================= */
+
+.console-wrapper {
+    padding: 0;
+    background: #fff;
+    border-radius: 14px;
+}
+
+/* Animación suave */
+.console-wrapper {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1),
+                transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.console-wrapper.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ========================================================= */
+/* 10) SCROLL SUAVE GLOBAL                                   */
+/* ========================================================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+/* ========================= */
+/* HERO STRIPE (COLUMNA IZQ) */
+/* ========================= */
+
+.vs-hero-left {
+    max-width: 520px;
+}
+
+.vs-hero-title-stripe {
+    font-size: 48px;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 16px;
+}
+
+.vs-hero-sub-stripe {
+    font-size: 20px;
+    color: #444;
+    margin-bottom: 28px;
+    line-height: 1.5;
+}
+
+.vs-btn {
+    background: #111;
+    color: #fff;
+    padding: 14px 26px;
+    border-radius: 10px;
+    font-weight: 600;
+    display: inline-block;
+    transition: 0.2s ease;
+}
+
+.vs-btn:hover {
+    background: #000;
+    transform: translateY(-2px);
+}
+
+/* ========================= */
+/* TERMINAL CYBER SUAVE      */
+/* ========================= */
+
+.console-wrapper {
+    background: #f5f5f5;
+    padding: 0;
+    border-radius: 14px;
+}
+
+.vs-terminal {
+    background: #1b1d22;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid #2a2c31;
+}
+
+.vs-terminal-bar {
+    background: #2a2c31;
+    padding: 10px 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.vs-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.vs-dot--red { background: #ff5f56; }
+.vs-dot--yellow { background: #ffbd2e; }
+.vs-dot--green { background: #27c93f; }
+
+.vs-terminal-body {
+    max-height: 260px;
+    overflow-y: auto;
+    padding: 18px;
+    font-family: "JetBrains Mono", monospace;
+    color: #e6e6e6;
+}
+
+.vs-log-line {
+    font-size: 13px;
+    color: #9fa3a9;
+    margin-bottom: 6px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .elementor-column {
+        text-align: center;
+    }
+}
+/* ========================= */
+/* BENTO FLEXBOX PREMIUM     */
+/* ========================= */
+
+.vs-bento-flex {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 26px;
+    justify-content: center;
+    margin-top: 60px;
+}
+
+.vs-bento-card {
+    flex: 1 1 260px;
+    max-width: 320px;
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 28px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+    transition: 0.2s ease;
+    border: 1px solid #e8e8e8;
+}
+
+.vs-bento-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(0,0,0,0.08);
+}
+
+.vs-bento-icon {
+    width: 42px;
+    height: 42px;
+    margin-bottom: 16px;
+    opacity: 0.9;
+}
+
+.vs-bento-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #111;
+    margin-bottom: 12px;
+}
+
+.vs-bento-text {
+    font-size: 15px;
+    color: #444;
+    line-height: 1.5;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .vs-bento-card {
+        max-width: 100%;
+    }
+}
+/* ========================= */
+/* SECCIÓN "CÓMO FUNCIONA"   */
+/* ========================= */
+
+.vs-steps {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+
+.vs-step {
+    flex: 1 1 300px;
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 32px;
+    border: 1px solid #e8e8e8;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+    transition: 0.2s ease;
+}
+
+.vs-step:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(0,0,0,0.08);
+}
+
+.vs-step-number {
+    font-size: 32px;
+    font-weight: 700;
+    color: #4da3ff;
+    margin-bottom: 12px;
+}
+
+.vs-step-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #111;
+    margin-bottom: 12px;
+}
+
+.vs-step-text {
+    font-size: 15px;
+    color: #444;
+    line-height: 1.5;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .vs-steps {
+        flex-direction: column;
+    }
+}
+/* ========================= */
+/* FOOTER PREMIUM STRIPE     */
+/* ========================= */
+
+.vs-footer {
+    background: #f8f9fb;
+    padding: 60px 0;
+    border-top: 1px solid #e5e7eb;
+}
+
+.vs-footer-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+    text-align: center;
+}
+
+/* Marca */
+.vs-footer-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 6px;
+}
+
+.vs-footer-sub {
+    font-size: 15px;
+    color: #555;
+}
+
+/* Enlaces */
+.vs-footer-links {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.vs-footer-links a {
+    color: #444;
+    font-size: 15px;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.vs-footer-links a:hover {
+    color: #111;
+    text-decoration: underline;
+}
+
+/* Copyright */
+.vs-footer-copy {
+    font-size: 14px;
+    color: #777;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .vs-footer-links {
+        justify-content: center;
+    }
+}
+/* ========================= */
+/* SECCIÓN DE PRECIOS        */
+/* ========================= */
+
+.vs-pricing {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.vs-price-card {
+    flex: 1 1 280px;
+    max-width: 340px;
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 32px;
+    border: 1px solid #e8e8e8;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+    transition: 0.2s ease;
+    text-align: center;
+}
+
+.vs-price-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(0,0,0,0.08);
+}
+
+.vs-price-featured {
+    border: 2px solid #4da3ff;
+    transform: scale(1.03);
+}
+
+.vs-price-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 6px;
+}
+
+.vs-price-sub {
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.vs-price-amount {
+    font-size: 32px;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 20px;
+}
+
+.vs-price-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 24px 0;
+    color: #444;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.vs-price-btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 10px;
+    background: #111;
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.vs-price-btn:hover {
+    background: #000;
+}
+
+.vs-price-btn-dark {
+    background: #4da3ff;
+}
+
+.vs-price-btn-dark:hover {
+    background: #1f7fe6;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .vs-price-card {
+        max-width: 100%;
+    }
+}
+/* ========================= */
+/* FEATURES AVANZADAS        */
+/* ========================= */
+
+.vs-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 26px;
+    justify-content: center;
+    margin-top: 60px;
+}
+
+.vs-feature-card {
+    flex: 1 1 260px;
+    max-width: 320px;
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 26px;
+    border: 1px solid #e8e8e8;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+    transition: 0.2s ease;
+    text-align: left;
+}
+
+.vs-feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(0,0,0,0.08);
+}
+
+.vs-feature-icon {
+    width: 38px;
+    height: 38px;
+    margin-bottom: 14px;
+    opacity: 0.9;
+}
+
+.vs-feature-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #111;
+    margin-bottom: 10px;
+}
+
+.vs-feature-text {
+    font-size: 15px;
+    color: #444;
+    line-height: 1.5;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .vs-feature-card {
+        max-width: 100%;
+    }
+}
+/* ========================= */
+/* TESTIMONIOS PREMIUM       */
+/* ========================= */
+
+.vs-testimonials {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    justify-content: center;
+    margin-top: 60px;
+}
+
+.vs-testimonial-card {
+    flex: 1 1 300px;
+    max-width: 360px;
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 26px;
+    border: 1px solid #e8e8e8;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+    transition: 0.2s ease;
+}
+
+.vs-testimonial-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(0,0,0,0.08);
+}
+
+.vs-testimonial-text {
+    font-size: 15px;
+    color: #333;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+.vs-testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.vs-testimonial-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+}
+
+.vs-testimonial-name {
+    font-size: 15px;
+    font-weight: 600;
+    color: #111;
+}
+
+.vs-testimonial-role {
+    font-size: 13px;
+    color: #666;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .vs-testimonial-card {
+        max-width: 100%;
+    }
+}
+/* ========================= */
+/* CONTACTO PREMIUM          */
+/* ========================= */
+
+.vs-contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: center;
+    align-items: flex-start;
+    margin-top: 60px;
+}
+
+.vs-contact-info {
+    flex: 1 1 300px;
+    max-width: 400px;
+}
+
+.vs-contact-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 10px;
+}
+
+.vs-contact-sub {
+    font-size: 16px;
+    color: #444;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.vs-contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.vs-contact-item {
+    font-size: 15px;
+    color: #333;
+}
+
+/* FORMULARIO */
+.vs-contact-form {
+    flex: 1 1 300px;
+    max-width: 420px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.vs-contact-form input,
+.vs-contact-form textarea {
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    font-size: 15px;
+    background: #fafafa;
+    transition: 0.2s ease;
+}
+
+.vs-contact-form input:focus,
+.vs-contact-form textarea:focus {
+    border-color: #4da3ff;
+    background: #fff;
+}
+
+.vs-contact-form textarea {
+    height: 120px;
+    resize: none;
+}
+
+.vs-contact-form button {
+    background: #111;
+    color: #fff;
+    padding: 14px;
+    border-radius: 10px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.vs-contact-form button:hover {
+    background: #000;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .vs-contact {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
+/* ========================= */
+/* TERMINAL ANIMADA AVANZADA */
+/* ========================= */
+
+.vs-terminal-adv {
+    width: 100%;
+    max-width: 800px;
+    margin: 60px auto;
+    background: #111;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 12px 32px rgba(0,0,0,0.25);
+    font-family: "JetBrains Mono", monospace;
+}
+
+.vs-terminal-header {
+    background: #1e1e1e;
+    padding: 10px 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.vs-terminal-header .dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.vs-terminal-header .red { background: #ff5f56; }
+.vs-terminal-header .yellow { background: #ffbd2e; }
+.vs-terminal-header .green { background: #27c93f; }
+
+.vs-terminal-title {
+    margin-left: auto;
+    color: #aaa;
+    font-size: 13px;
+}
+
+.vs-terminal-body {
+    padding: 20px;
+    height: 260px;
+    overflow-y: auto;
+    color: #d1d1d1;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.vs-terminal-line {
+    opacity: 0;
+    animation: fadeIn 0.4s forwards;
+}
+
+@keyframes fadeIn {
+    to { opacity: 1; }
+}
+/* ========================= */
+/* TERMINAL PRO              */
+/* ========================= */
+
+.vs-terminal-pro {
+    width: 100%;
+    max-width: 800px;
+    margin: 60px auto;
+    background: #111;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 12px 32px rgba(0,0,0,0.25);
+    font-family: "JetBrains Mono", monospace;
+}
+
+.vs-terminal-header {
+    background: #1e1e1e;
+    padding: 10px 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.vs-terminal-header .dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.red { background: #ff5f56; }
+.yellow { background: #ffbd2e; }
+.green { background: #27c93f; }
+
+.vs-terminal-title {
+    margin-left: auto;
+    color: #aaa;
+    font-size: 13px;
+}
+
+.vs-terminal-body {
+    padding: 20px;
+    height: 260px;
+    overflow-y: auto;
+    color: #d1d1d1;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.cursor {
+    display: inline-block;
+    animation: blink 0.8s infinite;
+}
+
+@keyframes blink {
+    0%, 50% { opacity: 1; }
+    50.01%, 100% { opacity: 0; }
+}
+
+.vs-terminal-line {
+    opacity: 0;
+    animation: fadeIn 0.4s forwards;
+    margin-bottom: 6px;
+}
+
+/* COLORES PRO */
+.vs-terminal-line.info { color: #9ecbff; }
+.vs-terminal-line.warn { color: #ffd479; }
+.vs-terminal-line.critical { color: #ff6b6b; }
+.vs-terminal-line.success { color: #8aff8a; }
+
+@keyframes fadeIn {
+    to { opacity: 1; }
+}
+/* Terminal PRO interactiva */
+
+.vs-terminal-pro {
+    width: 100%;
+    max-width: 800px;
+    margin: 60px auto;
+    background: #111;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 12px 32px rgba(0,0,0,0.25);
+    font-family: "JetBrains Mono", monospace;
+}
+
+.vs-terminal-header {
+    background: #1e1e1e;
+    padding: 10px 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.dot { width: 12px; height: 12px; border-radius: 50%; }
+.red { background: #ff5f56; }
+.yellow { background: #ffbd2e; }
+.green { background: #27c93f; }
+
+.vs-terminal-title {
+    margin-left: auto;
+    color: #aaa;
+    font-size: 13px;
+}
+
+.vs-terminal-body {
+    padding: 20px;
+    height: 260px;
+    overflow-y: auto;
+    color: #d1d1d1;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Scrollbar oscuro */
+.vs-terminal-body::-webkit-scrollbar { width: 8px; }
+.vs-terminal-body::-webkit-scrollbar-track { background: #111; }
+.vs-terminal-body::-webkit-scrollbar-thumb { background: #333; border-radius: 4px; }
+.vs-terminal-body::-webkit-scrollbar-thumb:hover { background: #444; }
+
+.vs-terminal-line { margin-bottom: 6px; }
+.vs-terminal-line.cmd { color: #9ecbff; }
+.vs-terminal-line.warn { color: #ffd479; }
+.vs-terminal-line.info { color: #d1d1d1; }
+
+.cursor {
+    display: inline-block;
+    animation: blink 0.8s infinite;
+}
+
+@keyframes blink {
+    0%, 50% { opacity: 1; }
+    50.01%, 100% { opacity: 0; }
+}
+
+.vs-terminal-input {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #1a1a1a;
+    padding: 12px 16px;
+    border-top: 1px solid #222;
+}
+
+.prompt { color: #4da3ff; }
+
+#vs-terminal-command {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #fff;
+    font-size: 14px;
+}
+.vs-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: #ffffff;
+    border-bottom: 1px solid #eee;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+}
+
+.vs-header-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.vs-logo {
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    font-size: 18px;
+}
+
+.vs-nav {
+    display: flex;
+    gap: 18px;
+    font-size: 14px;
+}
+
+.vs-nav a {
+    color: #444;
+    text-decoration: none;
+    padding: 4px 0;
+    position: relative;
+}
+
+.vs-nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 0;
+    height: 2px;
+    background: #111;
+    transition: width 0.2s ease;
+}
+
+.vs-nav a:hover::after {
+    width: 100%;
+}
+
+.vs-header-cta {
+    padding: 8px 16px;
+    border-radius: 999px;
+    background: #111;
+    color: #fff;
+    font-size: 14px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.2s ease;
+}
+
+.vs-header-cta:hover {
+    background: #000;
+}
+
+/* Responsive */
+@media (max-width: 800px) {
+    .vs-header-inner {
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+    .vs-nav {
+        display: none; /* versión simple sin menú móvil por ahora */
+    }
+}
+
+body:not(.elementor-editor-active) .reveal {
+    opacity: 0;
+    transform: translateY(32px);
+}
+
+
+body:not(.elementor-editor-active) .reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+
+/* Animación en cascada para las tarjetas de servicios */
+body:not(.elementor-editor-active) .vs-bento-card.reveal:nth-child(1) {
+    transition-delay: 0s;
+}
+
+
+body:not(.elementor-editor-active) .vs-bento-card.reveal:nth-child(2) {
+    transition-delay: 0,1s;
+}
+
+
+body:not(.elementor-editor-active) .vs-bento-card.reveal:nth-child(3) {
+    transition-delay: 0,2s;
+}
+
+
+body:not(.elementor-editor-active) .vs-bento-card.reveal:nth-child(4) {
+    transition-delay: 0,3s;
+}
+
+/* Delay premium para que los servicios entren después del hero */
+.vs-service-card.reveal {
+    transition-delay: 1s;
+}
+
+
+
+/* Cascada para los pasos del proceso */
+.vs-step.reveal:nth-child(1) {
+    transition-delay: 0s;
+}
+
+.vs-step.reveal:nth-child(2) {
+    transition-delay: 0.1s;
+}
+
+.vs-step.reveal:nth-child(3) {
+    transition-delay: 0.2s;
+}
+
+
+
+/* Cascada para las tarjetas de precios */
+.vs-price-card.reveal:nth-child(1) {
+    transition-delay: 0s;
+}
+
+.vs-price-card.reveal:nth-child(2) {
+    transition-delay: 0.1s;
+}
+
+.vs-price-card.reveal:nth-child(3) {
+    transition-delay: 0.2s;
+}
+/* Cascada para las features */
+.vs-feature-card.reveal:nth-child(1) {
+    transition-delay: 0s;
+}
+
+.vs-feature-card.reveal:nth-child(2) {
+    transition-delay: 0.1s;
+}
+
+.vs-feature-card.reveal:nth-child(3) {
+    transition-delay: 0.2s;
+}
+
+.vs-feature-card.reveal:nth-child(4) {
+    transition-delay: 0.3s;
+}
+
+.vs-feature-card.reveal:nth-child(5) {
+    transition-delay: 0.4s;
+}
+
+.vs-feature-card.reveal:nth-child(6) {
+    transition-delay: 0.5s;
+}
+/* Cascada para los testimonios */
+.vs-testimonial-card.reveal:nth-child(1) {
+    transition-delay: 0s;
+}
+
+.vs-testimonial-card.reveal:nth-child(2) {
+    transition-delay: 0.1s;
+}
+
+.vs-testimonial-card.reveal:nth-child(3) {
+    transition-delay: 0.2s;
+}
+/* Delay suave para la terminal del hero */
+.hero-title.reveal {
+    transition-delay: 0s;
+}
+
+.hero-subtitle.reveal {
+    transition-delay: 0.15s;
+}
+
+.hero-cta.reveal {
+    transition-delay: 0.3s;
+}
+
+.console-wrapper.reveal {
+    transition-delay: 0s;
+}
+/* HERO — Animación suave y sincronizada */
+.hero-title.reveal {
+    transition-delay: 0s;
+}
+
+.hero-subtitle.reveal {
+    transition-delay: 0.08s;
+}
+
+.hero-cta.reveal {
+    transition-delay: 0.16s;
+}
+
+.console-wrapper.reveal {
+    transition-delay: 0.24s;
+}
+/* ========================================================= */
+/* SISTEMA DE ESPACIADO ESTILO STRIPE                       */
+/* ========================================================= */
+
+:root {
+    --space-4: 4px;
+    --space-8: 8px;
+    --space-12: 12px;
+    --space-16: 16px;
+    --space-24: 24px;
+    --space-32: 32px;
+    --space-48: 48px;
+    --space-64: 64px;
+}
+
+/* Utilidades de padding */
+.p-4 { padding: var(--space-4); }
+.p-8 { padding: var(--space-8); }
+.p-12 { padding: var(--space-12); }
+.p-16 { padding: var(--space-16); }
+.p-24 { padding: var(--space-24); }
+.p-32 { padding: var(--space-32); }
+.p-48 { padding: var(--space-48); }
+.p-64 { padding: var(--space-64); }
+
+/* Utilidades de margin */
+.m-4 { margin: var(--space-4); }
+.m-8 { margin: var(--space-8); }
+.m-12 { margin: var(--space-12); }
+.m-16 { margin: var(--space-16); }
+.m-24 { margin: var(--space-24); }
+.m-32 { margin: var(--space-32); }
+.m-48 { margin: var(--space-48); }
+.m-64 { margin: var(--space-64); }
+/* ========================================================= */
+/* HERO GRADIENTE ANIMADO TIPO STRIPE                       */
+/* ========================================================= */
+
+.vs-hero-gradient {
+    position: relative;
+  	overflow: visible !important;
+    padding-top: 120px;
+    padding-bottom: 120px;
+}
+body.elementor-editor-active .vs-hero-gradient::before {
+    display: none !important;
+}
+
+.vs-hero-gradient::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(120deg, #4f46e5, #06b6d4, #9333ea);
+    background-size: 300% 300%;
+    animation: stripeGradient 12s ease-in-out infinite;
+    opacity: 0.35;
+    filter: blur(80px);
+    z-index: 0;
+}
+
+@keyframes stripeGradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ========================================================= */
+/* CONTENIDO DEL HERO (encima del gradiente)                */
+/* ========================================================= */
+
+.vs-hero-content {
+    position: relative;
+    z-index: 10;
+}
+
+/* ========================================================= */
+/* COLUMNA IZQUIERDA (texto)                                */
+/* ========================================================= */
+
+.vs-hero-left {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* ========================================================= */
+/* COLUMNA DERECHA (terminal pequeña)                       */
+/* ========================================================= */
+
+.vs-hero-right {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    margin-top: 48px;
+    min-height: 200px;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+}
+
+/* ========================================================= */
+/* TERMINAL PEQUEÑA                                          */
+/* ========================================================= */
+
+.console-wrapper {
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.06);
+    position: relative;
+    z-index: 10;
+}
+.vs-hero-right {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    margin-top: 48px;
+    min-height: 200px; /* evita que desaparezca */
+    width: 100%;
+}
+.console-wrapper {
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+/* ========================================= */
+/* HEADER CON GRADIENTE ANIMADO TIPO STRIPE  */
+/* ========================================= */
+
+.vs-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(255,255,255,0.8);
+    backdrop-filter: blur(12px);
+}
+
+/* Glow animado detrás del header */
+.vs-header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(120deg, #4f46e5, #06b6d4, #9333ea);
+    background-size: 300% 300%;
+    animation: stripeGradient 12s ease-in-out infinite;
+    opacity: 0.25;
+    filter: blur(40px);
+    z-index: -1;
+}
+
+/* Desactivar en Elementor */
+body.elementor-editor-active .vs-header::before {
+    display: none !important;
+}
+
+}
+
+/* Terminal del hero integrada */
+.vs-hero-terminal {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    position: relative;
+    z-index: 10;
+}
+
+/* Terminal interna oscura estilo Stripe */
+.vs-hero-terminal .vs-terminal,
+.vs-hero-terminal .vs-terminal-pro,
+.vs-hero-terminal .vs-terminal-adv {
+    background: #0f0f14 !important;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid #1f1f25;
+    position: relative;
+}
+/* Glow lateral premium estilo Stripe */
+.vs-hero-terminal .vs-terminal::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: -40px;
+    width: 120px;
+    background: radial-gradient(
+        circle at left center,
+        rgba(255,255,255,0.08),
+        transparent 70%
+    );
+    pointer-events: none;
+    z-index: 2;
+}
+/*terminal hero*/
+.vs-hero-terminal .vs-terminal::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: -40px;
+    width: 120px;
+    background: radial-gradient(
+        circle at right center,
+        rgba(255,255,255,0.06),
+        transparent 70%
+    );
+    pointer-events: none;
+    z-index: 2;
+}
+.vs-hero-terminal .vs-terminal {
+    box-shadow: 0 20px 60px rgba(0,0,0,0.35);
+}
+/* Estilo global para TODOS los botones de Elementor */
+.elementor-button {
+    background: #000 !important;
+    color: #fff !important;
+    padding: 14px 26px !important;
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+    font-size: 16px !important;
+    border: none !important;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.35) !important;
+    line-height: 1.2 !important;
+}
+
+/* Hover */
+.elementor-button:hover {
+    background: #111 !important;
+    box-shadow: 0 10px 24px rgba(0,0,0,0.45) !important;
+    transform: translateY(-2px) !important;
+}
+.vs-header-cta {
+    background: #000 !important;
+    color: #fff !important;
+    padding: 8px 18px !important;   /* más pequeño */
+    border-radius: 6px !important;
+    font-weight: 600 !important;
+    font-size: 14px !important;
+    border: none !important;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.25) !important;
+    line-height: 1.2 !important;
+    display: inline-block !important;
+    text-decoration: none !important;
+}
+
+.vs-header-cta:hover {
+    background: #111 !important;
+    box-shadow: 0 5px 14px rgba(0,0,0,0.35) !important;
+    transform: translateY(-1px) !important;
+}
